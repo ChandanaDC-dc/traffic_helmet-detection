@@ -1,0 +1,26 @@
+1) for downloading the dependencies for this project use this .
+
+pip install ultralytics opencv-python easyocr matplotlib pandas
+pip install opencv-contrib-python
+
+2) for downloading the bike-helmets/bike-helmets-detection datasets use this one
+
+https://universe.roboflow.com/bike-helmets/bike-helmet-detection-2vdjo/dataset/2
+
+
+3) for training,validation and testing the images use this one.
+
+yolo detect train data="Bike Helmet Detection.v2-more-preprocessing-augmentation.yolov8/data.yaml" model=yolov8n.pt epochs=50 imgsz=640
+
+
+4) then you will see
+runs/detect/train/weights/best.pt
+
+runs/detect/train/weights/
+    ├── best.pt   ← your best helmet detection model 🎯
+    └── last.pt   ← final model at the end of training
+
+
+5) then you will run 
+
+python main.py
